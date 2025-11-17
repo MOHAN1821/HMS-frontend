@@ -1,0 +1,8 @@
+version: "3.8"
+services:
+  hms-frontend-vue:
+    build: .
+    container_name: hms-frontend-vue
+    ports:
+      - "3002:80"
+    restart: always

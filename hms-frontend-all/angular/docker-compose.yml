@@ -1,0 +1,8 @@
+version: "3.8"
+services:
+  hms-frontend-angular:
+    build: .
+    container_name: hms-frontend-angular
+    ports:
+      - "3001:80"
+    restart: always

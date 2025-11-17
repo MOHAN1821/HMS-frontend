@@ -1,0 +1,11 @@
+{
+  "name": "hospital-frontend-angular",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build --prod"
+  },
+  "dependencies": {}
+}
